@@ -1,0 +1,45 @@
+# Build artifacts
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE folders
+.vs/
+.vscode/
+
+# Test and coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Package manager / tooling caches
+.nuget/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Blazor WebAssembly generated files (if ever added to the solution)
+wwwroot/_framework/
+wwwroot/service-worker-assets.js
+wwwroot/service-worker.published.js
+
+# npm/yarn/pnpm caches if frontend tooling is added
+node_modules/
